@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-generate-keywords",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SharpAPI.com Node.js SDK for generating keywords from text",
   "main": "src/index.js",
   "scripts": {
