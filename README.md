@@ -9,6 +9,8 @@
 
 **SharpAPI Keywords Generator** analyzes your content and automatically generates relevant keywords, tags, and key phrases. Perfect for SEO optimization, content organization, and metadata generation.
 
+Learn more about the [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -151,6 +153,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-seo-tags](https://www.npmjs.com/package/@sharpapi/sharpapi-node-seo-tags)
 - [@sharpapi/sharpapi-node-summarize-text](https://www.npmjs.com/package/@sharpapi/sharpapi-node-summarize-text)
 - [@sharpapi/sharpapi-node-product-categories](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-categories)
+
+Related APIs on SharpAPI.com:
+
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Paraphrase Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/paraphrase-text)
 
 ---
 
